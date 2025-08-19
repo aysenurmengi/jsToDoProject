@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+                <div class="card w-100 mt-5">
+                    <div class="card-body">
+                        <div class="col-md-6 mx-auto text-center">
+                            <h1 class="baslik" style="margin-top: 20px;">To Do</h1>
+                        <div class="input-group mb-330">
+                            <input  id="todoInput" type="text" class="form-control" id="todoInput" style="margin-top: 60px;" placeholder="Yeni Görev Ekle"> 
+                        </div>
+                        <div class="input-button mb-3">
+                            <button class="btn" id="addTaskButton" style="background-color: blueviolet; color: white; margin-top: 10px;">Ekle</button>
+                        </div>
+                    </div>
+                
+            
+
+                    <hr />
+
+                
+                    <div class="card-body">
+                        <div class="col-md-6 mx-auto text-center">
+                            <h5 class="card-title">Todo Listesi</h5>
+                            <form name="form2" id="todoListForm">
+                                <input id="todoSearch" type="text" class="form-control mt-3" placeholder="Todo Arayınız">
+                                <hr />
+                            </form>
+
+                            <ul class="list-group">
+                                <!--                         
+                                <li class="list-group-item d-flex justify-content-between">Todo 1
+                                <a href="#" class="delete-item">
+                                <i class="fa fa-remove"></i>
+                                </a>
+                            </li> -->
+                            </ul>
+                            <a href="#" id="clearButton" class="btn btn-primary btn-sm mt-3">Tüm Todoları Temizle</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
